@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "AI-Powered Industry Operations Intelligence and Management Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
